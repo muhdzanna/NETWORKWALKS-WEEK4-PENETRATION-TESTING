@@ -1,14 +1,15 @@
+# Week 4 – Public Evidence
 
-# Week 4 – Evidence
+This folder contains sanitized evidence from Milestone 1 (web reconnaissance and authentication testing).
 
-This folder contains supporting screenshots and documentation for the three project milestones.
+## Included
+- Web server response headers
+- Patient portal login page
+- Username enumeration response
+- Authentication response
+- SQL error disclosure
 
-## Evidence Categories
+## Privacy and scope
+Patient report screenshots, patient names, identifiers, dates of birth, medical results, credentials, hashes, staff records, shareholder information, and raw backups are intentionally excluded.
 
-- M1 – Initial Access and Web Reconnaissance
-- M2 – Password Cracking
-- M3 – Data Exposure and Metadata Analysis
-
-All evidence uploaded here is sanitized to protect confidential information.
-
-This project was conducted as an authorized NetworkWalks cybersecurity training exercise.
+Milestone 2 (password auditing) and Milestone 3 (metadata/backup investigation) evidence will be added only after suitable screenshots are supplied and reviewed for sensitive information.
